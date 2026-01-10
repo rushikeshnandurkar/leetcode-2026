@@ -32,4 +32,26 @@ public class Solution {
         }
         return null;
     }
+
+//    https://leetcode.com/problems/longest-substring-without-repeating-characters/
+    public int lengthOfLongestSubstring(String s) {
+        Map<Character, Integer> indexMap = new HashMap<>();
+        int longestSubstring = 0;
+        int currentSubstring = 0;
+        int start = 0;
+        int end = 0;
+        while (end < s.length()) {
+            char c = s.charAt(end);
+            if (indexMap.containsKey(c)) {
+                start = Math.max(start, indexMap.get(c)+1);
+            }
+            indexMap.put(c, end);
+            end++;
+            currentSubstring = end - start;
+            if (currentSubstring > longestSubstring) {
+                longestSubstring = currentSubstring;
+            }
+        }
+        return longestSubstring;
+    }
 }

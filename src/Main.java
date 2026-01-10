@@ -9,6 +9,12 @@ public class Main {
         System.out.println(solution.twoSum2_2(numbers, 100)[0]);
         System.out.println(solution.twoSum2_2(numbers, 100)[1]);
 
-
+//        https://leetcode.com/problems/longest-substring-without-repeating-characters/
+        System.out.println("https://leetcode.com/problems/longest-substring-without-repeating-characters/");
+        System.out.println(solution.lengthOfLongestSubstring("abcabcbb"));
+        System.out.println(solution.lengthOfLongestSubstring("bbbbb"));
+        System.out.println(solution.lengthOfLongestSubstring("pwwkew"));
+        System.out.println(solution.lengthOfLongestSubstring("abba"));
+        System.out.println(solution.lengthOfLongestSubstring("dvdf"));
     }
 }
